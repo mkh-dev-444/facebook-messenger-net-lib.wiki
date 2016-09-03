@@ -1,6 +1,6 @@
 # SendTextMessageAsync 
 
-Sends text message to user
+sends text message to user
 
 ## Parameters
 
