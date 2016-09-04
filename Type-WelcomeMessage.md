@@ -1,6 +1,6 @@
 # WelcomeMessage
 
-represents welome message which can be set to bot page at Facebook
+represents welcome message which can be set to bot page at Facebook
 
 ## Fields
 
