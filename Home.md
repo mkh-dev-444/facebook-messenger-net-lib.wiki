@@ -30,7 +30,7 @@
 
 * [Attachment](https://github.com/HiznyakNikita/facebook-messenger-net-lib/wiki/Type-Attachment) - represent a Image or Template attachment to message which sends to user
 * [TemplatePayload](https://github.com/HiznyakNikita/facebook-messenger-net-lib/wiki/Type-TemplatePayload) - represent a template type payload of attachment
-* [ImagePayload](https://github.com/HiznyakNikita/facebook-messenger-net-lib/wiki/Type-TemplatePayload) - represent a image type payload of attachment
+* [ImagePayload](https://github.com/HiznyakNikita/facebook-messenger-net-lib/wiki/Type-ImagePayload) - represent a image type payload of attachment
 * [ButtonTemplate](https://github.com/HiznyakNikita/facebook-messenger-net-lib/wiki/Type-ButtonTemplate) - represent a button template type payload of attachment
 * [GenericTemplate](https://github.com/HiznyakNikita/facebook-messenger-net-lib/wiki/Type-GenericPayload) - represent a generic template type payload of attachment
 * [ReceiptTemplate](https://github.com/HiznyakNikita/facebook-messenger-net-lib/wiki/Type-ReceiptPayload) - represent a receipt template type payload of attachment
