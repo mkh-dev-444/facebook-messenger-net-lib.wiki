@@ -1,5 +1,8 @@
 # facebook-messenger-net-lib
 
+[Offiial API docs](https://developers.facebook.com/docs/messenger-platform)
+[Example of usage](https://github.com/HiznyakNikita/social-pools-blocks/tree/develop)
+
 ## API methods Description
 
 ### Messages methods
